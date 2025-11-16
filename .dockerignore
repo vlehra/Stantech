@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.db
+.env
+.venv/
+.git/
+.gitignore
+.mypy_cache/
+.pytest_cache/
+.alembic/
+.DS_Store
+build/
+dist/
+node_modules/
